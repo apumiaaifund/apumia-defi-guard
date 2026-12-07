@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-defi-guard)](https://m8ven.ai/mcp/apumiaaifund/apumia-defi-guard?s=readme)
+
 # APUMIA DeFi & RWA Invariant Guard
 
 **Zero-Trust pre-execution transaction firewall and RWA Proof-of-Reserve invariant verifier for autonomous DeFi agents and institutional vaults.**
